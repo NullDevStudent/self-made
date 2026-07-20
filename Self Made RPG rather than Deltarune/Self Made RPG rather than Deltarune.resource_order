@@ -1,0 +1,26 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Fonts","order":2,"path":"folders/Fonts.yy",},
+    {"name":"objects","order":5,"path":"folders/objects.yy",},
+    {"name":"characters","order":5,"path":"folders/objects/characters.yy",},
+    {"name":"playable","order":1,"path":"folders/objects/characters/playable.yy",},
+    {"name":"combat","order":6,"path":"folders/objects/combat.yy",},
+    {"name":"main menu","order":4,"path":"folders/objects/main menu.yy",},
+    {"name":"Rooms","order":3,"path":"folders/Rooms.yy",},
+    {"name":"game","order":7,"path":"folders/Rooms/game.yy",},
+    {"name":"main_menu","order":6,"path":"folders/Rooms/main_menu.yy",},
+    {"name":"scripts","order":7,"path":"folders/scripts.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_combat_controller","order":1,"path":"objects/obj_combat_controller/obj_combat_controller.yy",},
+    {"name":"obj_main_menu","order":1,"path":"objects/obj_main_menu/obj_main_menu.yy",},
+    {"name":"obj_options_menu","order":2,"path":"objects/obj_options_menu/obj_options_menu.yy",},
+    {"name":"obj_player","order":2,"path":"objects/obj_player/obj_player.yy",},
+    {"name":"obj_question_prompt","order":4,"path":"objects/obj_question_prompt/obj_question_prompt.yy",},
+    {"name":"obj_ui_menu","order":3,"path":"objects/obj_ui_menu/obj_ui_menu.yy",},
+    {"name":"rm_continue","order":3,"path":"rooms/rm_continue/rm_continue.yy",},
+    {"name":"rm_game","order":1,"path":"rooms/rm_game/rm_game.yy",},
+    {"name":"rm_menu","order":1,"path":"rooms/rm_menu/rm_menu.yy",},
+    {"name":"rm_options","order":2,"path":"rooms/rm_options/rm_options.yy",},
+  ],
+}
